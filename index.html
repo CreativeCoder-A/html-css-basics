@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel = "stylesheet" href = "style.css">    
+    </head>
+
+    <body>
+        
+    <b><div class="div-header">
+        <a href="#Introduction">Introduction</a>
+        <a href ="#Images">Images</a>
+        <a href="#Bookmarks">Bookmarks</a>
+        <a href="#Contact">Contact</a> 
+        <p style="background-image: url('blue.jpg');"></p>
+    </div></b>
+    
+        
+
+    <div class="div-intro" id="Introduction">
+        <h2> Section 1: Introduction </h2>
+        <h2> Welcome to Our Web Page </h2>
+        <p>This page demonstrates various HTML concepts including hyperlinks, bookmarks, images, and styling</p>
+        <p>Scroll down or use the navigation bar to explore different sections. </p>
+    </div>
+
+
+    <div class="div-image" id ="Images">
+        <h2>Section 2: Images and Floating Images</h2>
+        <h2>Using Images in HTML</h2>
+        <p>Below are examples of images, floating images, and clickable image links</p>
+        <p> <img src ="yellow.jpg" alt="picture of yellow star" style="float:none;width: 300px;height: 300px;"> </p>
+        <p> <img src ="girl.jpg" alt="picture of a girl" style="float:left;width: 100px;height: 100px;"> </p>
+        <p>This is an example of a left-floating image. The text wraps around it.</p>
+        <p> <img src ="cute.jpg" alt="picture of a crying baby" style="float:right;width: 130px;height: 130px;"> </p>
+        <p>This is an example of a right-floating image. The text wraps around it.</p>
+        <p>Click the image below to visit W3Schools</p>
+        <p><a href = "https://www.w3schools.com/">
+        <img src ="w3.png" alt="W3Schools" style="float:none; width: 250px;height: 250px;"></a></p>
+    </div>
+
+    <div class="div-book" id ="Bookmarks"></div>
+        <h2>Section 3: Bookmarks</h2>
+        <h2>Using Bookmarks in HTML</h2>
+        <p>Click the link below to jump back to the introduction section</p>
+        <p><a style="text-decoration: underline; color: blue;"
+        href = "#Introduction">Go to Introduction</a> </p>
+
+
+    <div class="div-cont" id ="Contact"></div>
+        <h2><p>Section 4: Contact Section with Email Link and Button as a Link</p></h2>
+        <h2>Contact Us</h2>
+        <p>Have questions? Send us an email.</p>
+        <p><a style="color: blue;" 
+        href="mailto:angeline.capina189@gmail.com">Send Email</a></p>
+        <p>Or visit our HTML tutorial by clicking the button below</p> 
+        <p><button onclick="document.location='https://www.w3schools.com/html/'"> HTML Tutorial</button></p>
+
+</body>
+</html>
